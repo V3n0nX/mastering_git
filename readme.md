@@ -1,4 +1,4 @@
-Welcome to Git!
+Heyoo everyone, welcome to my Git guide!
 
-This is coming from 'v3n0nx'
+Yoo!
 I'm adding this from 'feature-branch'
