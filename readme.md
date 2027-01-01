@@ -1,4 +1,3 @@
-Heyoo everyone, welcome to my Git guide!
+hello , git
 
-Yoo!
 I'm adding this from 'feature-branch'
